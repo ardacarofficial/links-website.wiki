@@ -170,3 +170,17 @@ First open the project files and click edit `index.html``. Then check if the cod
 ```
 
 Box 1 above is for the text field and box 2 is for the link.
+
+## Edit footer
+
+First open the project files and click edit ```index.html```. Go to line 169 and check if it is the same as below codes. You can search for codes if they are not the same.
+
+```html
+<footer>
+  <p>
+    <a href="#link">Your Name </a> | Copyright Text
+  </p>
+</footer>
+```
+
+You can change the link of the site from the `<a>` tag, and you can change the copyright field text from the `<p>` tag.
