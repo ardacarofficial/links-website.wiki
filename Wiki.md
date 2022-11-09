@@ -44,7 +44,7 @@ The code on line 80 is where the code mentioned above ends. The code is as follo
 </section>
 ```
 
-We will add social media icons between these codes. As an example, I have added the Facebook social media icon code below.
+We will add social media icons between these codes. As an example, I have added the Facebook social media icon code below. You can also make the #link text in the href="#link" text to the link address.
 
 ```html
 <div class="main_icon_container">
