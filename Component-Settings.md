@@ -150,7 +150,7 @@ Each menu is linked to a ```<section>``` the menu button with ID ```menu-1``` is
 
 If you delete the menus, you can only see the ```menu-1-container``` ID element on the screen.
 
-## Edit Boxes
+## Editing Boxes
 
 First open the ``index.html`` file. Then look for the codes below.
 
@@ -171,7 +171,7 @@ First open the ``index.html`` file. Then look for the codes below.
 
 Box 1 above is for the text field and box 2 is for the link. You can copy these codes to create and edit new junction boxes or text boxes.
 
-## Edit Footer
+## Editing Footer
 
 First open the ``index.html`` file. Then look for the codes below.
 
