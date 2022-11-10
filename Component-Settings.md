@@ -1,6 +1,6 @@
 ## Change Profile Photo
 
-We have 2 ways to change profile photo. 
+We have two ways to change profile photo. 
 
 * Upload logo.png to img folder
 * Changing the src path of the image from HTML tags
