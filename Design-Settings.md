@@ -1,4 +1,4 @@
-First, open the style.css file from the css folder. In :root you can change any color, size or anything else of the design. All you have to do is write the value you want opposite the variable and save the file.
+First, open the `style.css` file from the css folder. In :root you can change any color, size or anything else of the design. All you have to do is write the value you want opposite the variable and save the file.
 
 ```css
 /* From the :root element you can easily change the colors of the design, its size and so on. */
