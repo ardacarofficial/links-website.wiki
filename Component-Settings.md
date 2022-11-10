@@ -1,6 +1,6 @@
-## Change Profile Photo
+## Editing Profile Photo
 
-We have two ways to change profile photo. 
+We have two ways to edit profile photo. 
 
 * Upload logo.png to img folder
 * Changing the src path of the image from HTML tags
@@ -19,7 +19,7 @@ First, upload your profile photo to any image upload site, if you have any image
 
 Then delete the ```img/logo.png``` text in the ```src``` section and paste the image link.
 
-## Change The Title And Description
+## Editing The Title And Description
 
 First open the ``index.html`` file. Then look for the codes below.
 
